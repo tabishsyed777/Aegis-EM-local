@@ -42,3 +42,52 @@ The API keeps recent events in memory, so a restart clears them. For a public pr
 Deploy the `backend` folder as an ASGI service that runs `uvicorn main:app --host 0.0.0.0 --port $PORT`. Set `INGEST_API_KEY`, `DASHBOARD_API_KEY`, and `ALLOWED_ORIGINS` on that backend. Then set `apiBase` in `api-config.js` to the backend's HTTPS base URL and push the change; GitHub Pages will redeploy automatically.
 
 GitHub Pages only hosts the static dashboard; the backend must run on a separate service. Until the backend URL and an authorized incident feed are configured, the hosted page remains in simulation mode. The API is a prototype with in-memory storage; it is not an operational emergency system. The commander approval control is a demo only and never dispatches units or sends public alerts.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["Aegis-EM-local"]
+    root --> n0["backend/ (3 files): Backend service"]
+    root --> n1[".github/ (1 files): GitHub Actions workflows"]
+    root --> n2["api-config.js: JavaScript module"]
+    root --> n3["app.js: JavaScript module"]
+    root --> n4["index.html: Web application entry page"]
+    root --> n5["realtime.css: Stylesheet"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `Aegis-EM-local` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 12 |
+| **Primary Languages** | CSS (2), JavaScript (2), HTML (1), Python (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `backend/` | Directory | 3 | Backend service and logic |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `api-config.js` | File | 1 | JavaScript module |
+| `app.js` | File | 1 | JavaScript module |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `realtime.css` | File | 1 | Stylesheet |
+| `styles.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
