@@ -26,12 +26,29 @@
 
     <main id="overview">
       <header class="topbar"><div class="breadcrumb">Operations <span>/</span> Command center</div><div class="top-actions"><span class="clock" id="connection-status"><i></i> LIVE SIMULATION</span><span class="wall-clock" id="wall-clock"></span><button class="icon-button" aria-label="Notifications">♧<b></b></button><button class="commander-button"><span class="avatar small">TS</span> Commander</button></div></header>
-      <section class="page-heading"><div><p class="eyebrow">AEGIS EM &nbsp; / &nbsp; INCIDENT SIMULATION <span>·</span> MUMBAI REGION</p><h1>Coordinate an incident from first report to review.</h1><p class="subheading">Aegis EM lets response teams rehearse a Mumbai incident. Locate the report, follow the checks and review the proposed alert. This simulation cannot dispatch crews or send a public warning.</p></div><button id="new-incident" class="primary-button"><span>＋</span> Run demo incident</button></section>
+      <section class="page-heading"><div><p class="eyebrow">AEGIS EM &nbsp; / &nbsp; INCIDENT SIMULATION <span>·</span> MUMBAI REGION</p><h1>Rehearse an incident response.</h1><p class="subheading">Follow a simulated incident in Mumbai from the first report to a draft public alert. Aegis EM lets teams practise decisions without dispatching crews or sending warnings.</p><button id="new-incident" class="primary-button"><span>＋</span> Run demo incident</button></div><svg class="locator-art" viewBox="0 0 340 300" fill="none" aria-hidden="true">
+ <defs>
+  <radialGradient id="locator-glow"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffffff" stop-opacity=".14"/></radialGradient>
+  <linearGradient id="locator-beam" x1="0" x2="1"><stop stop-color="#4567da" stop-opacity=".03"/><stop offset="1" stop-color="#4567da" stop-opacity=".38"/></linearGradient>
+ </defs>
+ <g stroke="#698dd8" stroke-opacity=".44">
+  <circle cx="170" cy="150" r="138" fill="url(#locator-glow)"/>
+  <circle cx="170" cy="150" r="127" stroke-width="5" stroke-dasharray="1 7"/>
+  <circle cx="170" cy="150" r="96"/><circle cx="170" cy="150" r="49"/>
+  <path d="M170 0V300M20 150H320" stroke-dasharray="4 6"/>
+ </g>
+ <path d="M170 150V12A138 138 0 0 1 289.5 81Z" fill="url(#locator-beam)"/>
+ <path d="M170 150 289.5 81" stroke="#4567da"/>
+ <path d="M79 169 113 112 170 150 197 210 247 175" stroke="#435fc1" stroke-width="1.6" stroke-dasharray="4 5"/>
+ <g stroke="white" stroke-width="3" fill="#3657cd"><circle cx="79" cy="169" r="6"/><circle cx="113" cy="112" r="7"/><circle cx="247" cy="175" r="6"/><circle cx="197" cy="210" r="7" fill="#088575"/></g>
+ <circle cx="170" cy="150" r="27" fill="#f66360" fill-opacity=".14" stroke="#ed7779"/>
+ <circle cx="170" cy="150" r="13" fill="#e84e51" stroke="white" stroke-width="4"/>
+</svg></section>
 
       <nav class="briefing" aria-label="Explore the incident exercise">
-<a href="#incident"><b>01</b><span><strong>Locate the incident</strong>Select a priority report to locate it on the map. Check the list for its assigned units.</span></a>
-<a href="#agents"><b>02</b><span><strong>Inspect the response</strong>Trace triage, hazard checks and resource suggestions before reviewing the draft alert.</span></a>
-<a href="#fleet"><b>03</b><span><strong>Check fleet coverage</strong>Compare unit assignments, arrival estimates and which crews are already on scene.</span></a>
+<a href="#incident"><b>01</b><span><strong>Locate the incident</strong>Choose a report to see its location and assigned units.</span></a>
+<a href="#agents"><b>02</b><span><strong>Inspect the response</strong>Review triage, hazards and the proposed public alert.</span></a>
+<a href="#fleet"><b>03</b><span><strong>Check fleet coverage</strong>Compare arrival estimates with crews already on scene.</span></a>
 </nav>
 <section class="metrics" aria-label="Operational metrics">
         <article class="metric"><div class="metric-top"><span>Open incidents</span><span class="metric-icon red"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20ZM12 9v5m0 3v.1"/></svg></span></div><strong id="metric-incidents">03</strong><small><i class="red-text"></i> 1 needs commander review</small></article>
@@ -82,6 +99,7 @@
   <div><span class="bio-label">About the Founder</span>
     <h2 id="founder-name">Tabish Syed</h2>
     <div class="bio-title">AI Agent Architect<br />Founder of Aegis EM</div>
+    <a class="project-mail" href="mailto:tabishsyed05@gmail.com?subject=Aegis%20EM%20enquiry">Discuss a simulation <span aria-hidden="true">↗</span></a>
   </div>
   <div class="bio-links">
     <a href="tel:+917875012501"><b>Phone</b><span>+91 78750 12501</span></a>

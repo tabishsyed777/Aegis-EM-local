@@ -186,3 +186,32 @@ dialog .dialog-copy,dialog .eyebrow {color:#496280}
 @media(max-width:640px){.map-wrap .map-tooltip {max-width:60%;right:8px;inset-block-start:8px!important}}
 .approval-box:not(:has(#approve-button)) {background:#e7faf2!important;border-color:#91d5b9!important}
 .approval-box:not(:has(#approve-button)) :is(b,p) {color:#10583f}
+
+/* Product introduction and founder contact */
+.page-heading {flex-wrap:nowrap;padding:clamp(22px,2.6vw,44px);margin:20px 0}
+.page-heading:after {display:none}
+.page-heading h1 {text-wrap:balance;max-width:19ch;margin:12px 0 16px}
+.page-heading .subheading {max-width:59ch;line-height:1.55;margin:0 0 20px}
+.page-heading .primary-button {display:inline-flex;align-items:center;gap:8px;min-height:46px}
+.locator-art {width:34%;max-width:380px;flex:none;margin:auto}
+.briefing {margin:20px 0}
+.briefing a {transition:box-shadow .2s,border-color .2s}
+.briefing a:hover,.briefing a:focus-visible {border-color:#6d92ec;box-shadow:0 8px 20px #2444a018}
+.briefing a:hover b,.briefing a:focus-visible b {color:white;background:#254bbb}
+@media(max-width:1050px){.locator-art{width:29%}}
+@media(max-width:760px){.locator-art{display:none}.page-heading{padding:24px 18px}.page-heading .eyebrow{letter-spacing:.085em}}
+@media(prefers-reduced-motion:reduce){.briefing a{transition:none}}
+#founder {
+ --contact-accent: #244db7;
+ border-radius:20px;
+ background:linear-gradient(110deg, color-mix(in srgb,var(--contact-accent) 7%,transparent),transparent 58%),#fff;
+ box-shadow:0 18px 55px -36px #14274247;
+}
+#founder .bio-label {color:var(--contact-accent);letter-spacing:.17em}
+#founder .bio-links {min-width:min(100%,300px)}
+#founder .bio-links a {gap:18px;line-height:1.55}
+#founder .bio-links a:hover {color:var(--contact-accent)}
+#founder .project-mail {display:inline-flex;align-items:center;gap:10px;min-height:42px;margin-top:14px;padding:8px 17px;border-radius:50px;font:600 14px/1.45 system-ui;letter-spacing:0;text-decoration:none;background:var(--contact-accent);color:#fff}
+#founder .project-mail:hover {filter:brightness(1.1);text-decoration:underline;text-underline-offset:3px}
+#founder .project-mail:focus-visible {outline:3px solid var(--contact-accent);outline-offset:4px}
+@media(max-width:610px){#founder .bio-links a{gap:8px}}
